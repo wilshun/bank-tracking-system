@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="BankMainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageBankAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="PersonalBankStatement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="ManageEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="AddNewEmployee.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

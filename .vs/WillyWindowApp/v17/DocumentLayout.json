@@ -1,0 +1,142 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\MyVisualStudioProjects\\WillyWindowApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|c:\\myvisualstudioprojects\\willywindowapp\\willywindowapp\\bankmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\bankmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|C:\\MyVisualStudioProjects\\WillyWindowApp\\willywindowapp\\managebankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\managebankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|c:\\myvisualstudioprojects\\willywindowapp\\willywindowapp\\personalbankstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\personalbankstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|c:\\myvisualstudioprojects\\willywindowapp\\willywindowapp\\managebankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\managebankaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|C:\\MyVisualStudioProjects\\WillyWindowApp\\willywindowapp\\personalbankstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\personalbankstatement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|c:\\myvisualstudioprojects\\willywindowapp\\willywindowapp\\bankmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\bankmainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|c:\\myvisualstudioprojects\\willywindowapp\\willywindowapp\\addnewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66506EA4-79CD-4069-A49C-3F63E73B15D6}|WillyWindowApp\\WillyWindowApp.csproj|solutionrelative:willywindowapp\\addnewemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 486,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BankMainForm.cs",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\BankMainForm.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\BankMainForm.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\BankMainForm.cs",
+              "RelativeToolTip": "WillyWindowApp\\BankMainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:23:48.025Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ManageBankAccount.cs",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\ManageBankAccount.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\ManageBankAccount.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\ManageBankAccount.cs",
+              "RelativeToolTip": "WillyWindowApp\\ManageBankAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:21:23.388Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonalBankStatement.cs [Design]",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\PersonalBankStatement.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\PersonalBankStatement.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\PersonalBankStatement.cs [Design]",
+              "RelativeToolTip": "WillyWindowApp\\PersonalBankStatement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:10:17.731Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageBankAccount.cs [Design]",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\ManageBankAccount.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\ManageBankAccount.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\ManageBankAccount.cs [Design]",
+              "RelativeToolTip": "WillyWindowApp\\ManageBankAccount.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T19:51:49.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonalBankStatement.cs",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\PersonalBankStatement.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\PersonalBankStatement.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\PersonalBankStatement.cs",
+              "RelativeToolTip": "WillyWindowApp\\PersonalBankStatement.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAuwE4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:21:27.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankMainForm.cs [Design]",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\BankMainForm.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\BankMainForm.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\BankMainForm.cs [Design]",
+              "RelativeToolTip": "WillyWindowApp\\BankMainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:13:08.911Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AddNewEmployee.cs",
+              "DocumentMoniker": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\AddNewEmployee.cs",
+              "RelativeDocumentMoniker": "WillyWindowApp\\AddNewEmployee.cs",
+              "ToolTip": "C:\\MyVisualStudioProjects\\WillyWindowApp\\WillyWindowApp\\AddNewEmployee.cs",
+              "RelativeToolTip": "WillyWindowApp\\AddNewEmployee.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAtwCIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T20:04:02.292Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
